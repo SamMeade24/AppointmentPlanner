@@ -4,7 +4,7 @@ export const Tile = ({ name, description }) => {
   return (
     <div className="tile-container">
       <p className="tile-title">{name}</p>
-      {Object.values(description).map((val, index) => (
+      {Object.entries(description).map(([key, val], index) => key !== 'name' && (
         <p key={index} className="tile">{val}</p>
       ))}
     </div>

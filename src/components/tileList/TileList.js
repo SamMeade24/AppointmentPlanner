@@ -5,7 +5,7 @@ export const TileList = ({ list }) => {
   return (
     <div>
       {list.map(item => (
-        <Tile key={item.name} name={item.name} description={item} />
+        <Tile key={item.name + (item.email || item.date || '')} name={item.name} description={item} />
       ))}
     </div>
   );

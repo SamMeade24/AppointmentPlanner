@@ -12,10 +12,8 @@ export const ContactsPage = ({ contacts, addContact }) => {
 
   // Checks for duplicate names
   useEffect(() => {
-    // Checks if the name exists in contacts
     const nameExists = contacts.some(contact => contact.name === name);
 
-    // Updates state
     setIsDuplicate(nameExists);
   }, [name, contacts]);
 
@@ -29,11 +27,6 @@ export const ContactsPage = ({ contacts, addContact }) => {
       setEmail("");
     } 
   };
-
-  /*
-  Using hooks, check for contact name in the 
-  contacts array variable in props
-  */
 
   return (
     <div>

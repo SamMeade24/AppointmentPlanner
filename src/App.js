@@ -13,12 +13,12 @@ function App() {
   function addContact(name, phone, email) {
     const newContact = {name, phone, email};
 
-    setContacts([...contacts, newContact]);
+    setContacts(prev => [...prev, newContact]);
   }
 
   //Defined addAppointment function
-  function addAppointment(name, contact, date, time) {
-    const newAppointment = {name, contact, date, time};
+  function addAppointment(title, contact, date, time) {
+    const newAppointment = {title, contact, date, time};
 
     setAppointments([...appointments, newAppointment]);
   }

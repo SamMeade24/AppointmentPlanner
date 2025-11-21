@@ -6,7 +6,7 @@ export const ContactPicker = ({ contacts, onChange, value, name}) => {
         <option value="">No Contact Selected</option>
         {contacts.map(contact => (
           <option key={contact.name} value={contact.name}>{contact.name}</option>
-        ))};
+        ))}
     </select>
   );
 };
